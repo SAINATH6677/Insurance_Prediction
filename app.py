@@ -2,7 +2,7 @@ import streamlit as st
 from src.prediction import Insurance_Prediction
 
 st.title("Insurance Prediction")
-st.write("oh my god this project predicta the price for insurance hehehwhwhwhwhwhwhehehehehehehe")
+st.write("-----------------------------------")
 
 Age = st.number_input("Enter Age", min_value=0, max_value=120)
 Annual_Income_LPA = st.number_input("Enter Annual Income in LPA", min_value=0)
